@@ -761,7 +761,7 @@ export default function HomePage() {
 
           <div className="border-t border-border mt-10 pt-6 flex flex-wrap justify-between gap-3 text-[10px] text-muted-foreground">
             <span>© {new Date().getFullYear()} A S Plastics. All rights reserved.</span>
-            <span>Made with ❤️ by <a href="https://nerdtech.in" target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-primary transition-colors">NerdTech</a></span>
+            <span>Made with ❤️ by <a href="https://www.nerdtechsoftwares.com/" target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-primary transition-colors">NerdTech</a></span>
           </div>
         </div>
       </footer>
