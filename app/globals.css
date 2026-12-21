@@ -173,6 +173,8 @@ button {
 .bottom-0 { bottom: 0; }
 .left-0 { left: 0; }
 .right-0 { right: 0; }
+.bottom-4 { bottom: 1rem; }
+.right-4 { right: 1rem; }
 .bottom-6 { bottom: 1.5rem; }
 .right-6 { right: 1.5rem; }
 .top-3 { top: 0.75rem; }
@@ -409,6 +411,8 @@ details.group[open] .group-open\:rotate-180 {
   .sm\:items-end { align-items: flex-end !important; }
   .sm\:self-auto { align-self: auto !important; }
   .sm\:gap-5 { gap: 1.25rem !important; }
+  .sm\:bottom-6 { bottom: 1.5rem !important; }
+  .sm\:right-6 { right: 1.5rem !important; }
 }
 
 @media (min-width: 1024px) {
