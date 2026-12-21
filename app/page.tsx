@@ -293,7 +293,7 @@ export default function HomePage() {
                 key={href}
                 href={href}
                 aria-current={activeSection === href.slice(1) ? 'true' : undefined}
-                className={`font-medium hover:text-primary transition-colors py-1 ${activeSection === href.slice(1) ? 'text-primary' : ''}`}
+                className={`font-medium hover:text-primary transition-colors min-h-[44px] flex items-center ${activeSection === href.slice(1) ? 'text-primary' : ''}`}
                 onClick={() => setMobileMenu(false)}
               >
                 {label}
@@ -521,9 +521,9 @@ export default function HomePage() {
                 className="w-full aspect-[1.3] object-cover"
                 loading="lazy"
               />
-              <div className="absolute bottom-0 left-0 bg-primary text-primary-foreground px-7 py-5">
-                <p className="text-3xl font-extrabold leading-none">Since 2015</p>
-                <p className="mt-1 text-[11px] font-medium opacity-90">
+              <div className="absolute bottom-0 left-0 bg-primary text-primary-foreground px-4 py-3 sm:px-7 sm:py-5">
+                <p className="text-xl sm:text-3xl font-extrabold leading-none">Since 2015</p>
+                <p className="mt-1 text-[10px] sm:text-[11px] font-medium opacity-90">
                   Rooted in Nashik. Focused on industrial excellence.
                 </p>
               </div>
@@ -673,15 +673,15 @@ export default function HomePage() {
 
             <div className="border-t border-border">
               {faqs.map(([question, answer]) => (
-                <details key={question} className="group border-b border-border py-5 cursor-pointer">
-                  <summary className="flex cursor-pointer list-none justify-between items-center gap-4 text-sm font-bold text-foreground">
+                <details key={question} className="group border-b border-border cursor-pointer">
+                  <summary className="flex cursor-pointer list-none justify-between items-center gap-4 py-4 min-h-[44px] text-sm font-bold text-foreground">
                     {question}
                     <ChevronDown
                       size={16}
                       className="shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180"
                     />
                   </summary>
-                  <p className="mt-3.5 text-xs leading-6 text-muted-foreground pr-4">{answer}</p>
+                  <p className="pb-5 text-xs leading-6 text-muted-foreground pr-4">{answer}</p>
                 </details>
               ))}
             </div>
@@ -770,7 +770,7 @@ export default function HomePage() {
       <Button
         variant="whatsapp"
         size="icon"
-        className="fixed bottom-6 right-6 z-40 h-14 w-14 rounded-full shadow-lg [&_svg]:size-6 hover:scale-105 transition-transform"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 h-14 w-14 rounded-full shadow-lg [&_svg]:size-6 hover:scale-105 transition-transform"
         onClick={() => handleEnquire()}
         aria-label="Chat with A S Plastics on WhatsApp"
       >
